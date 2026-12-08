@@ -26,6 +26,12 @@ layout: default
   <a href="{{ '/seminar-2026/' | relative_url }}">Seminar · 3 November 2026</a>
 </nav>
 
+<aside class="seminar-callout" aria-labelledby="curelm-heading">
+  <p class="card-kicker">28 May 2027 · NoDaLiDa · Copenhagen</p>
+  <h2 id="curelm-heading"><a href="{{ '/curelm-2027/' | relative_url }}">First Workshop on Cultural Reasoning in Language Models (CuReLM 2027)</a></h2>
+  <p>Join us on Friday morning to discuss how language models use cultural context and how to evaluate competing interpretations of a text.</p>
+</aside>
+
 <aside class="seminar-callout" aria-labelledby="seminar-heading">
   <div>
     <p class="card-kicker">3 November 2026 · KUA, room 23.3.17</p>

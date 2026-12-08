@@ -9,7 +9,7 @@ permalink: /curelm-2027/
   <a class="event-back" href="{{ '/' | relative_url }}">CuRe project home</a>
   <p class="eyebrow">CuReLM 2027 at <a href="https://eventsignup.ku.dk/nodalida-27">NoDaLiDa 2027</a></p>
   <h1>First Workshop on Cultural Reasoning in Language Models</h1>
-  <p class="event-lead">Two readers may recognise the same biblical echo in Karen Blixen’s <i>Seven Gothic Tales</i> and disagree about what it means. What evidence should a language model offer for either reading? How would we judge its answer?</p>
+  <p class="event-lead">CuReLM brings together researchers in natural language processing, literary studies and cultural analytics to study how language models use cultural and historical context to interpret texts.</p>
   <dl class="event-facts">
     <div><dt>When</dt><dd><time datetime="2027-05-28">Friday 28 May 2027</time><br>Morning session</dd></div>
     <div><dt>Where</dt><dd>South Campus, University of Copenhagen<br>Copenhagen, Denmark</dd></div>
@@ -25,7 +25,7 @@ permalink: /curelm-2027/
 
 <h2 id="topics">Topics</h2>
 
-CuReLM brings researchers in natural language processing, literary studies and cultural analytics together to study how models connect textual evidence with cultural and historical knowledge. Literature gives us cases where several readings are defensible. We also welcome work on other forms of cultural discourse, across languages and historical periods, with particular interest in Nordic and underrepresented languages.
+We welcome studies of literature and other forms of cultural discourse across languages, communities and historical periods. We particularly encourage work on Nordic languages and on languages underrepresented in NLP.
 
 - How can a model trace a quotation, allusion or motif to an earlier text and explain how a later author transforms it?
 - What context helps a model interpret irony, metaphor or narrative perspective? Which details are lost when it summarises or compares texts?

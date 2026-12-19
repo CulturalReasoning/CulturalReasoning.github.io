@@ -156,6 +156,11 @@ Literature is culturally dense and resistant to easy classification. It gives us
     <h3>Alexander Conroy</h3>
     <p>Computational literary studies and cultural analytics</p>
   </article>
+  <article class="person-card">
+    <p class="role">Incoming PhD Fellow · July 2027</p>
+    <h3>András Kovács</h3>
+    <p>Cultural reasoning, language-model evaluation, and model adaptation</p>
+  </article>
 </div>
 
 <div class="supporting-grid">

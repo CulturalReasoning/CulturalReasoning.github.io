@@ -9,7 +9,6 @@ layout: default
     <p class="hero-question">How good are LLMs at cultural reasoning? Can we make them better? What does “better” even mean?</p>
     <p class="hero-summary">CuRe brings together natural language processing and literary studies to develop better ways of evaluating and training language models for culturally grounded reasoning.</p>
     <div class="hero-actions">
-      <a class="button button-primary" href="#hiring">PhD position</a>
       <a class="button button-secondary" href="#publications">Publications</a>
     </div>
   </div>
@@ -40,20 +39,6 @@ layout: default
   </div>
   <a class="button button-primary" href="{{ '/seminar-2026/' | relative_url }}">Full programme and abstracts <span aria-hidden="true">→</span></a>
 </aside>
-
-<div id="hiring" class="hiring-card">
-  <div>
-    <p class="card-kicker">We are hiring</p>
-    <h2>PhD fellowship in Cultural Reasoning with Language Models</h2>
-    <p>The PhD is centred on NLP: benchmark design, retrieval and RAG, model adaptation, training data, expert feedback, and evaluation under ambiguity. Literature provides the demanding test case, but the research questions concern language-model training and evaluation more broadly.</p>
-    <div class="job-facts">
-      <span><strong>Deadline</strong> 8 November 2026</span>
-      <span><strong>Start</strong> 1 February 2027</span>
-      <span><strong>Location</strong> Copenhagen</span>
-    </div>
-  </div>
-  <a class="button button-light" href="https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=167227&DepartmentId=19976&MediaId=5124&IsAdPreviewRequest=true&AdvertisementId=122993">Read the call and apply</a>
-</div>
 
 ## Project summary
 
@@ -170,11 +155,6 @@ Literature is culturally dense and resistant to easy classification. It gives us
     <p class="role">Postdoctoral Researcher</p>
     <h3>Alexander Conroy</h3>
     <p>Computational literary studies and cultural analytics</p>
-  </article>
-  <article class="person-card person-card-open">
-    <p class="role">Open position · Start February 2027</p>
-    <h3><a href="https://candidate.hr-manager.net/ApplicationInit.aspx?cid=3010&ProjectId=167227&DepartmentId=19976&MediaId=5124&IsAdPreviewRequest=true&AdvertisementId=122993">PhD Fellow</a></h3>
-    <p>Cultural reasoning, language-model evaluation, and model adaptation</p>
   </article>
 </div>
 

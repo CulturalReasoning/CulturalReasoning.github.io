@@ -10,6 +10,7 @@ permalink: /curelm-2027/
   <p class="eyebrow">CuReLM 2027 at <a href="https://eventsignup.ku.dk/nodalida-27">NoDaLiDa 2027</a></p>
   <h1>First Workshop on Cultural Reasoning in Language Models</h1>
   <p class="event-lead">CuReLM brings together researchers in natural language processing, literary studies and cultural analytics to study how language models use cultural and historical context to interpret texts.</p>
+  <p><strong><a href="https://openreview.net/group?id=NoDaLiDa/2027/Workshop/CuReLM">Submit on OpenReview</a></strong> by <time datetime="2027-03-15T23:59:00-12:00">15 March 2027, 23:59 Anywhere on Earth</time>.</p>
   <dl class="event-facts">
     <div><dt>When</dt><dd><time datetime="2027-05-28">Friday 28 May 2027</time><br>Morning session</dd></div>
     <div><dt>Where</dt><dd>South Campus, University of Copenhagen<br>Copenhagen, Denmark</dd></div>
@@ -18,33 +19,44 @@ permalink: /curelm-2027/
 </div>
 
 <nav class="section-nav" aria-label="Workshop sections">
-  <a href="#topics">Topics</a>
+  <a href="#topics">Call for papers</a>
   <a href="#submissions">Submissions and dates</a>
   <a href="#organisers">Organisers and contact</a>
 </nav>
 
-<h2 id="topics">Topics</h2>
+<h2 id="topics">Call for papers</h2>
 
 We welcome studies of literature and other forms of cultural discourse across languages, communities and historical periods. We particularly encourage work on Nordic languages and on languages underrepresented in NLP.
 
 - How can a model trace a quotation, allusion or motif to an earlier text and explain how a later author transforms it?
+- When do models read older texts through present-day norms, values or word meanings?
 - What context helps a model interpret irony, metaphor or narrative perspective? Which details are lost when it summarises or compares texts?
 - How can we test whether an interpretation draws on the evidence a model retrieves or on a reading it encountered during training?
 - How can annotators and domain experts assess the support for competing readings and record the grounds for their disagreement?
 
-We plan to combine contributed talks and posters with a discussion in which participants compare model interpretations of the same passages.
+We plan to combine contributed talks and posters with a discussion in which participants compare model interpretations of the same passage. We will provide an English translation if needed.
 
 <h2 id="submissions">Submissions and dates</h2>
 
-We welcome empirical and methodological papers, datasets, evaluation studies, demonstrations and position papers. The call for papers and submission link will appear here.
+We welcome empirical and methodological papers, datasets, evaluation studies, demonstrations and position papers with a concrete research question.
 
-These dates for authors are **provisional** and follow the [NoDaLiDa workshop timetable](https://www.aclweb.org/portal/content/workshop-proposals-26th-nordic-conference-computational-linguistics).
+[Submit an anonymised PDF on OpenReview](https://openreview.net/group?id=NoDaLiDa/2027/Workshop/CuReLM) using the [two-column ACL template](https://github.com/acl-org/acl-style-files). Choose one of three formats.
 
-| Milestone | Provisional date |
+- **Long papers** — up to 8 pages
+- **Short papers** — up to 4 pages
+- **Extended abstracts** — up to 2 pages
+
+References and optional sections on limitations and ethical considerations do not count towards these limits. All three formats undergo double-blind review.
+
+For any format, choose **archival** for presentation and publication in the workshop proceedings or **non-archival** for presentation only. OpenReview makes the title, abstract and author list of each accepted submission public.
+
+All authors need an OpenReview profile. Please create yours well before the deadline. OpenReview activates new profiles with an institutional email address automatically. Other new profiles require moderation.
+
+| Milestone | Date |
 | --- | --- |
-| Paper submission | 15 March 2027 |
+| Submission deadline | 15 March 2027, 23:59 Anywhere on Earth (UTC−12) |
 | Notification of acceptance | 12 April 2027 |
-| Camera-ready papers | 26 April 2027 |
+| Camera-ready papers | 26 April 2027, 23:59 Anywhere on Earth (UTC−12) |
 
 <h2 id="organisers">Organisers and contact</h2>
 

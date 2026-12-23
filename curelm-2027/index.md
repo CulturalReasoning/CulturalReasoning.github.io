@@ -44,11 +44,11 @@ We welcome empirical and methodological papers, datasets, evaluation studies, de
 
 - **Long papers** — up to 8 pages
 - **Short papers** — up to 4 pages
-- **Extended abstracts** — up to 2 pages
+- **Extended abstracts** — up to 2 pages, **non-archival only**
 
 References and optional sections on limitations and ethical considerations do not count towards these limits. All three formats undergo double-blind review.
 
-For any format, choose **archival** for presentation and publication in the workshop proceedings or **non-archival** for presentation only. OpenReview makes the title, abstract and author list of each accepted submission public.
+For long and short papers, choose **archival** for presentation and publication in the workshop proceedings or **non-archival** for presentation only. OpenReview makes the title, abstract and author list of each accepted submission public.
 
 All authors need an OpenReview profile. Please create yours well before the deadline. OpenReview activates new profiles with an institutional email address automatically. Other new profiles require moderation.
 

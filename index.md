@@ -124,10 +124,6 @@ Literature is culturally dense and resistant to easy classification. It gives us
   </article>
 </div>
 
-### Related reading
-
-- [Digital Humanities in Norway — DHNB Publications, Vol. 8 No. 2 (2026)](https://journals.uio.no/dhnbpub/issue/view/dhnb2026-2)
-
 ## Expected outcomes
 
 <div class="outcome-grid">
